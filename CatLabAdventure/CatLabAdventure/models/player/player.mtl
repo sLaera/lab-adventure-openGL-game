@@ -1,0 +1,12 @@
+# Blender 3.3.1 MTL File: 'player.blend'
+# www.blender.org
+
+newmtl Materiale
+Ns 618.687561
+Ka 0.052239 0.052239 0.052239
+Kd 0.002872 0.616592 0.000000
+Ks 0.671642 0.671642 0.671642
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 3
